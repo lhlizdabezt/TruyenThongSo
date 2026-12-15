@@ -1,3 +1,9 @@
+# v1.2.4 - Speech, modulation and parity checks
+
+A standard-library Python script now checks the 15 saved theoretical BER values, three speech SNR calculations and all 48 single-bit errors across the eight valid codewords. The guide traces the first-bit correction and distinguishes the saved comparison table from new MATLAB simulations.
+
+The compact archive includes the checks and the MATLAB inputs for the BER and decoder examples. The speech check requires the reference WAV in the full repository. The [group report and presentation](https://github.com/lhlizdabezt/TruyenThongSo/tree/v1.2.4/Nhom5_DoAnTTS) remain available in the tagged project.
+
 # v1.2.3 - Evidence Layout and Source Boundary Repair
 
 ## Changes
