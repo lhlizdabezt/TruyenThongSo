@@ -1,63 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
-  <title id="title">Digital Communications MATLAB topic map</title>
-  <desc id="desc">Line-free animated SVG topic map for AWGN, BER, QPSK, companding and LDPC.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1120" />
-      <stop offset="48%" stop-color="#164e63" />
-      <stop offset="100%" stop-color="#0f766e" />
-    </linearGradient>
-    <style>
-      .title { font: 800 36px Segoe UI, Arial, sans-serif; fill: #ffffff; letter-spacing: 0; }
-      .sub { font: 650 19px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
-      .card { fill: rgba(255,255,255,.12); stroke: rgba(255,255,255,.28); stroke-width: 1.2; }
-      .card2 { fill: rgba(15,23,42,.48); stroke: rgba(255,255,255,.22); stroke-width: 1.2; }
-      .tag { font: 800 17px Segoe UI, Arial, sans-serif; fill: #f8fafc; letter-spacing: 0; }
-      .note { font: 600 14px Segoe UI, Arial, sans-serif; fill: #cffafe; letter-spacing: 0; }
-      .barA { fill: #38bdf8; animation: barA 3.8s ease-in-out infinite; transform-origin: bottom; }
-      .barB { fill: #fbbf24; animation: barB 4.2s ease-in-out infinite; transform-origin: bottom; }
-      .barC { fill: #a7f3d0; animation: barC 4.6s ease-in-out infinite; transform-origin: bottom; }
-      @keyframes barA { 0%, 100% { transform: scaleY(.72); opacity: .72; } 50% { transform: scaleY(1); opacity: 1; } }
-      @keyframes barB { 0%, 100% { transform: scaleY(.58); opacity: .7; } 50% { transform: scaleY(.95); opacity: 1; } }
-      @keyframes barC { 0%, 100% { transform: scaleY(.82); opacity: .76; } 50% { transform: scaleY(1.06); opacity: 1; } }
-    </style>
-  </defs>
-  <rect width="1100" height="300" rx="26" fill="url(#bg)" />
-  <rect x="42" y="36" width="486" height="102" rx="18" class="card2" />
-  <text x="70" y="80" class="title">Signal Processing Lab</text>
-  <text x="72" y="113" class="sub">MATLAB simulations for communications review.</text>
-
-  <rect x="548" y="32" width="330" height="112" rx="18" class="card" />
-  <text x="576" y="68" class="tag">Core Review Path</text>
-  <text x="576" y="94" class="note">Scripts, figures, reports, and release.</text>
-  <text x="576" y="116" class="note">AWGN and matched-filter evidence.</text>
-  <text x="576" y="136" class="note">BER, companding, and LDPC.</text>
-
-  <rect x="890" y="36" width="94" height="102" rx="18" class="card" />
-  <rect x="915" y="78" width="12" height="48" rx="6" class="barA" />
-  <rect x="938" y="64" width="12" height="62" rx="6" class="barB" />
-  <rect x="961" y="52" width="12" height="74" rx="6" class="barC" />
-  <text x="937" y="158" text-anchor="middle" class="note">BER</text>
-
-  <g>
-    <rect x="72" y="184" width="146" height="58" rx="18" class="card" />
-    <text x="145" y="219" text-anchor="middle" class="tag">AWGN</text>
-    <rect x="242" y="184" width="172" height="58" rx="18" class="card" />
-    <text x="328" y="219" text-anchor="middle" class="tag">Matched Filter</text>
-    <rect x="438" y="184" width="112" height="58" rx="18" class="card" />
-    <text x="494" y="219" text-anchor="middle" class="tag">BASK</text>
-    <rect x="574" y="184" width="112" height="58" rx="18" class="card" />
-    <text x="630" y="219" text-anchor="middle" class="tag">BPSK</text>
-    <rect x="710" y="184" width="112" height="58" rx="18" class="card" />
-    <text x="766" y="219" text-anchor="middle" class="tag">BFSK</text>
-    <rect x="846" y="184" width="112" height="58" rx="18" class="card" />
-    <text x="902" y="219" text-anchor="middle" class="tag">QPSK</text>
-  </g>
-
-  <rect x="72" y="260" width="250" height="24" rx="12" fill="rgba(15,23,42,.56)" />
-  <rect x="346" y="260" width="232" height="24" rx="12" fill="rgba(15,23,42,.56)" />
-  <rect x="602" y="260" width="300" height="24" rx="12" fill="rgba(15,23,42,.56)" />
-  <text x="197" y="278" text-anchor="middle" class="note">Companding: A-law and mu-law</text>
-  <text x="462" y="278" text-anchor="middle" class="note">LDPC bit-flipping decoder</text>
-  <text x="752" y="278" text-anchor="middle" class="note">Reports, slides and release snapshots</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Theoretical bit error rates at Eb/N0 = 0 dB</title>
+  <desc id="desc">The saved comparison table gives 0.0786 for BPSK and 0.1587 for both on-off BASK and orthogonal BFSK.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #f6f7f4; }
+    .number { font-family: Consolas, monospace; font-weight: bold; }
+    .key { fill: #a1dfcc; font-weight: bold; }
+    .highlight { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .56; } }
+    @media (prefers-reduced-motion: reduce) { .highlight { animation: none; } }
+  </style>
+  <rect width="1100" height="300" rx="16" fill="#0e2436"/>
+  <text x="36" y="39" font-size="17" text-anchor="start" class="key">DIGITAL COMMUNICATIONS   /   CHAPTER 4</text>
+  <text x="35" y="83" font-size="33" text-anchor="start" font-weight="bold">Theoretical bit error rates at Eb/N0 = 0 dB</text>
+  <rect x="34" y="109" width="333" height="137" rx="10" fill="#18394b"/>
+  <circle cx="56" cy="137" r="5" fill="#efbb77" class="highlight" style="animation-delay:-0s"/>
+  <text x="73" y="144" font-size="20" text-anchor="start" class="key">BPSK</text>
+  <text x="54" y="187" font-size="28" text-anchor="start" class="number">0.0786</text>
+  <text x="54" y="222" font-size="18" text-anchor="start">Antipodal waveforms</text>
+  <rect x="383" y="109" width="333" height="137" rx="10" fill="#18394b"/>
+  <circle cx="405" cy="137" r="5" fill="#efbb77" class="highlight" style="animation-delay:-1s"/>
+  <text x="422" y="144" font-size="20" text-anchor="start" class="key">BASK</text>
+  <text x="403" y="187" font-size="28" text-anchor="start" class="number">0.1587</text>
+  <text x="403" y="222" font-size="18" text-anchor="start">On-off signaling</text>
+  <rect x="732" y="109" width="333" height="137" rx="10" fill="#18394b"/>
+  <circle cx="754" cy="137" r="5" fill="#efbb77" class="highlight" style="animation-delay:-2s"/>
+  <text x="771" y="144" font-size="20" text-anchor="start" class="key">BFSK</text>
+  <text x="752" y="187" font-size="28" text-anchor="start" class="number">0.1587</text>
+  <text x="752" y="222" font-size="18" text-anchor="start">Orthogonal waveforms</text>
+  <text x="36" y="283" font-size="19" text-anchor="start">Coherent detection in additive white Gaussian noise. Each value is rounded to four decimal places.</text>
 </svg>

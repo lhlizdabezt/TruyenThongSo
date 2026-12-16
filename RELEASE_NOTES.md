@@ -1,3 +1,9 @@
+# v1.2.5 - Bit error rates at 0 dB
+
+The comparison shows theoretical BER for BPSK, on-off BASK, and orthogonal BFSK in additive white Gaussian noise. The Python checks reproduce the 15 saved probabilities to four decimal places and recover 48 single-bit errors in the six-bit parity example.
+
+The compact archive includes the diagrams and verification code. The three speech SNR checks use the recording in the full repository. The group report and slides remain in the tagged project.
+
 # v1.2.4 - Speech, modulation and parity checks
 
 A standard-library Python script now checks the 15 saved theoretical BER values, three speech SNR calculations and all 48 single-bit errors across the eight valid codewords. The guide traces the first-bit correction and distinguishes the saved comparison table from new MATLAB simulations.

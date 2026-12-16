@@ -1,69 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Digital Communications MATLAB Coursework portfolio visual</title>
-  <desc id="desc">Line-free SVG visual summarizing TruyenThongSo for GitHub portfolio review.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07111f" />
-      <stop offset="55%" stop-color="#0f766e" />
-      <stop offset="100%" stop-color="#1d4ed8" />
-    </linearGradient>
-    <style>
-      .title { font: 800 38px Segoe UI, Arial, sans-serif; fill: #f8fafc; letter-spacing: 0; }
-      .subtitle { font: 650 22px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
-      .body { font: 550 17px Segoe UI, Arial, sans-serif; fill: #e0f2fe; letter-spacing: 0; }
-      .label { font: 800 17px Segoe UI, Arial, sans-serif; fill: #0f172a; letter-spacing: 0; }
-      .small { font: 700 15px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
-      .panel { fill: rgba(15, 23, 42, .72); stroke: rgba(255, 255, 255, .22); stroke-width: 1.5; }
-      .light { fill: #e0f2fe; }
-      .accent { fill: #fbbf24; }
-      .teal { fill: #2dd4bf; }
-      .blue { fill: #60a5fa; }
-      .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: center; }
-      .soft { animation: soft 4.5s ease-in-out infinite; transform-origin: center; }
-      @keyframes pulse { 0%, 100% { opacity: .72; transform: scale(.985); } 50% { opacity: 1; transform: scale(1.025); } }
-      @keyframes soft { 0%, 100% { opacity: .62; } 50% { opacity: 1; } }
-    </style>
-  </defs>
-  <rect width="1200" height="360" rx="28" fill="url(#bg)" />
-  <rect x="44" y="42" width="640" height="134" rx="22" class="panel" />
-  <text x="76" y="94" class="title">Digital Communications</text>
-  <text x="78" y="131" class="subtitle">MATLAB coursework portfolio</text>
-  <text x="78" y="160" class="body">AWGN, matched filters, BER, QPSK, companding and LDPC.</text>
-
-  <rect x="716" y="42" width="418" height="134" rx="22" class="panel" />
-  <text x="746" y="82" class="subtitle">Reviewer Signals</text>
-  <text x="746" y="116" class="body">English docs, releases, reports and scripts.</text>
-  <text x="746" y="150" class="body">Traceable MATLAB evidence with clear scope.</text>
-
-  <g class="pulse">
-    <rect x="74" y="222" width="154" height="52" rx="18" class="light" />
-    <text x="151" y="255" text-anchor="middle" class="label">MATLAB</text>
-  </g>
-  <g class="soft">
-    <rect x="252" y="222" width="142" height="52" rx="18" class="accent" />
-    <text x="323" y="255" text-anchor="middle" class="label">AWGN</text>
-  </g>
-  <g class="pulse">
-    <rect x="418" y="222" width="194" height="52" rx="18" class="teal" />
-    <text x="515" y="255" text-anchor="middle" class="label">Matched Filter</text>
-  </g>
-  <g class="soft">
-    <rect x="636" y="222" width="122" height="52" rx="18" class="blue" />
-    <text x="697" y="255" text-anchor="middle" class="label">BER</text>
-  </g>
-  <g class="pulse">
-    <rect x="782" y="222" width="138" height="52" rx="18" class="light" />
-    <text x="851" y="255" text-anchor="middle" class="label">QPSK</text>
-  </g>
-  <g class="soft">
-    <rect x="944" y="222" width="154" height="52" rx="18" class="accent" />
-    <text x="1021" y="255" text-anchor="middle" class="label">LDPC</text>
-  </g>
-
-  <rect x="74" y="306" width="350" height="26" rx="13" fill="rgba(15,23,42,.72)" />
-  <rect x="450" y="306" width="300" height="26" rx="13" fill="rgba(15,23,42,.72)" />
-  <rect x="776" y="306" width="322" height="26" rx="13" fill="rgba(15,23,42,.72)" />
-  <text x="249" y="325" text-anchor="middle" class="small">Digital communications foundations</text>
-  <text x="600" y="325" text-anchor="middle" class="small">Report-backed coursework evidence</text>
-  <text x="937" y="325" text-anchor="middle" class="small">MATLAB scripts, figures, and reports</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Independent checks of three course exercises</title>
+  <desc id="desc">The Python checks cover theoretical bit error rates, speech quantization, and single-bit errors.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #f6f7f4; }
+    .number { font-family: Consolas, monospace; font-weight: bold; }
+    .key { fill: #a1dfcc; font-weight: bold; }
+    .highlight { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .56; } }
+    @media (prefers-reduced-motion: reduce) { .highlight { animation: none; } }
+  </style>
+  <rect width="1100" height="300" rx="16" fill="#0e2436"/>
+  <text x="36" y="39" font-size="17" text-anchor="start" class="key">DIGITAL COMMUNICATIONS   /   MATLAB</text>
+  <text x="35" y="83" font-size="33" text-anchor="start" font-weight="bold">Independent checks of three course exercises</text>
+  <rect x="34" y="109" width="333" height="137" rx="10" fill="#18394b"/>
+  <circle cx="56" cy="137" r="5" fill="#efbb77" class="highlight" style="animation-delay:-0s"/>
+  <text x="73" y="144" font-size="20" text-anchor="start" class="key">Modulation</text>
+  <text x="54" y="187" font-size="28" text-anchor="start" class="number">15 values</text>
+  <text x="54" y="222" font-size="18" text-anchor="start">Three schemes at five ratios</text>
+  <rect x="383" y="109" width="333" height="137" rx="10" fill="#18394b"/>
+  <circle cx="405" cy="137" r="5" fill="#efbb77" class="highlight" style="animation-delay:-1s"/>
+  <text x="422" y="144" font-size="20" text-anchor="start" class="key">Speech</text>
+  <text x="403" y="187" font-size="28" text-anchor="start" class="number">3 SNR values</text>
+  <text x="403" y="222" font-size="18" text-anchor="start">Uniform, mu-law, and A-law</text>
+  <rect x="732" y="109" width="333" height="137" rx="10" fill="#18394b"/>
+  <circle cx="754" cy="137" r="5" fill="#efbb77" class="highlight" style="animation-delay:-2s"/>
+  <text x="771" y="144" font-size="20" text-anchor="start" class="key">Parity checks</text>
+  <text x="752" y="187" font-size="28" text-anchor="start" class="number">48 cases</text>
+  <text x="752" y="222" font-size="18" text-anchor="start">One flipped bit per codeword test</text>
+  <text x="36" y="283" font-size="19" text-anchor="start">The speech check uses the reference WAV from the full project. The compact archive omits the recording.</text>
 </svg>

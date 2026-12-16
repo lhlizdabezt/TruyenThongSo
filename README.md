@@ -6,7 +6,7 @@ The chapter exercises follow a signal through additive white Gaussian noise (AWG
 
 ## Reproduce the calculations
 
-Run the [independent Python check](scripts/check_coursework.py) from the repository root with Python 3.9 or later. It uses the standard library.
+The [calculation guide](assets/portfolio-motion.svg) summarizes the three checks. Run the [independent Python check](scripts/check_coursework.py) from the repository root with Python 3.9 or later. It uses the standard library.
 
 ```sh
 python scripts/check_coursework.py
@@ -23,7 +23,9 @@ The script checks 15 theoretical bit error rates (BERs) and all 48 single-bit er
 | [BASK, BPSK and BFSK](Chapter4/22207056_LuongHaiLong) | Generate passband signals and detect the received bits | Run Problems 1–3 for new simulations. [Problem 4](Chapter4/22207056_LuongHaiLong/Problem4.m) plots previously saved values. |
 | [Gray-coded QPSK](Chapter4QPSK/22207056_LuongHaiLong/QPSK.m) | Project each received symbol onto two orthogonal carriers and choose the nearest point | Simulated BER and the coherent QPSK reference for 5,000 bits at each of four energy ratios |
 
-At $E_b/N_0=0$ dB, the theoretical BPSK error probability is 0.0786. The on-off BASK and orthogonal BFSK examples each give 0.1587. The Python check evaluates the formulas at 0, 2, 4, 6 and 8 dB and compares them with the four-decimal table in Problem 4.
+![Theoretical bit error rates at 0 dB for BPSK, on-off BASK, and orthogonal BFSK are 0.0786, 0.1587, and 0.1587.](assets/digital-comms-motion.svg)
+
+The Python check evaluates each formula at $E_b/N_0$ values of 0, 2, 4, 6, and 8 dB and compares all 15 results with the four-decimal table in Problem 4. These values are theoretical predictions. The simulated error fractions depend on the sampled noise and transmitted bits.
 
 ## Speech companding
 
